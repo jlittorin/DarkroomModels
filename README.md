@@ -25,6 +25,18 @@ image.
 - On 32 held-out scans: 80 % of the visible defects found at 81 % precision on colour negatives, 39 % at 80 % on slides.
 - SHA-256: f0e100d1ac031153dee806346cca5f1d96658b9cc143ebb87bee4f7f066edf8d
 
+## face-mesh-v2.onnx (release models-2026-12)
+
+MediaPipe Face Mesh V2: 478 landmarks of a face cropped to 256 × 256, the eyelids among them. Used by People's eyes check,
+which marks each face's eyes open, closed or not clear.
+
+- Weights: Google's `face_landmarks_detector.tflite` in the Face Landmarker bundle `face_landmarker.task` (float16,
+  version 1, SHA-256 64184e229b263107bc2b804c6625db1341ff2bb731874b0bcc2fe6544e0bc9ff), Apache License 2.0
+  ([LICENSE-mediapipe-face-mesh-v2.txt](LICENSE-mediapipe-face-mesh-v2.txt)). Converted to ONNX (opset 17) with tf2onnx and
+  its inputs and outputs renamed; the weights are unchanged.
+- Exported with Darkroom's `tools/ModelExport/export_face_mesh.py`.
+- SHA-256: eca304726de8a758b58c94c424489e207e0c841327f897d783bd77330f8f8fd5
+
 ## gazetteer-geonames-20261104.gaz (release gazetteer-2026-11)
 
 Place names for Darkroom's map (GEO.3): searching places by name as they are typed, and naming the place a photo was taken
