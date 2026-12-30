@@ -37,6 +37,17 @@ which marks each face's eyes open, closed or not clear.
 - Exported with Darkroom's `tools/ModelExport/export_face_mesh.py`.
 - SHA-256: eca304726de8a758b58c94c424489e207e0c841327f897d783bd77330f8f8fd5
 
+## bild-film-grain-2026-12.onnx (release models-2026-12-grain)
+
+Bild's film grain network: takes the grain and scanner noise out of scans of colour negatives, on density by channel. Used by
+Film grain in Detail. Trained by Bild's `tools/DenoiseTrain` on 224 of the author's own photos, with real grain cut from 135 of
+the author's own scans: 14 colour negative stocks from a Plustek OpticFilm 8300i at 3600 dpi. The weights hold no image.
+
+- Weights: the author's own, MIT licence ([LICENSE-bild-film-grain.txt](LICENSE-bild-film-grain.txt)). A later network is a new
+  file, `bild-film-grain-<version>.onnx`, in a release of its own (`models-<version>-grain`), under the same licence.
+- On 144 test pictures with the grain of three films it was not trained on: 35.4 dB, against 23.6 dB with their grain.
+- SHA-256: e9a0eaec6da505927cebc6ceed729c5d311939ab1089f20e31e77ed8131734d0
+
 ## gazetteer-geonames-20261104.gaz (release gazetteer-2026-11)
 
 Place names for Darkroom's map (GEO.3): searching places by name as they are typed, and naming the place a photo was taken
