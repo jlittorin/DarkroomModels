@@ -40,8 +40,12 @@ which marks each face's eyes open, closed or not clear.
 ## bild-film-grain-2026-12.onnx (release models-2026-12-grain)
 
 Bild's film grain network: takes the grain and scanner noise out of scans of colour negatives, on density by channel. Used by
-Film grain in Detail. Trained by Bild's `tools/DenoiseTrain` on 224 of the author's own photos, with real grain cut from 135 of
-the author's own scans: 14 colour negative stocks from a Plustek OpticFilm 8300i at 3600 dpi. The weights hold no image.
+Film grain in Detail.
+
+Trained by Bild's `tools/DenoiseTrain` on 224 clean photos with real film grain added. The grain was cut from 135 scans of
+14 colour negative stocks, made on a Plustek OpticFilm 8300i at 3600 dpi. Most of the photos are camera raws from
+raw.pixls.us: 187 are CC0 and 15 are CC BY-NC-SA 4.0. The licence of 16 older sample files is not known, and 6 photos are
+the author's own. The weights hold no image.
 
 - Weights: the author's own, MIT licence ([LICENSE-bild-film-grain.txt](LICENSE-bild-film-grain.txt)). A later network is a new
   file, `bild-film-grain-<version>.onnx`, in a release of its own (`models-<version>-grain`), under the same licence.
